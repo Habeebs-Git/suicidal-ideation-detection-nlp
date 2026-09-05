@@ -36,5 +36,5 @@ This project uses Natural Language Processing (NLP) and LSTM deep learning model
 
 \## Research Paper
 
-Research paper included in repository.
+Research paper included in repository and was published with a proof published certificate.
 
